@@ -8,6 +8,21 @@
       ],
       "@/assets/*": [
         "./assets/*"
+      ],
+      "@ui/*": [
+        "./src/components/ui/*"
+      ],
+      "@layout/*": [
+        "./src/components/layout/*"
+      ],
+      "@screens/*": [
+        "./src/screens/*"
+      ],
+      "@theme": [
+        "./src/styles/theme"
+      ],
+      "@assets/*": [
+        "./assets/*"
       ]
     }
   },

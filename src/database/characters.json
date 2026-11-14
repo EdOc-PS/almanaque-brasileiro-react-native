@@ -1,0 +1,1456 @@
+[
+  {
+    "id": "saci",
+    "name": "SACI-PERERÊ",
+    "kicker": "LENDA DO",
+    "titleLines": [
+      "SACI",
+      "PE-",
+      "RERÊ"
+    ],
+    "nickname": "O brincalhão",
+    "biomes": [
+      "mata-atlantica"
+    ],
+    "theme": {
+      "background": "#C4DB57",
+      "surface": "#A9C443",
+      "footer": "#6F8A26",
+      "accent": "#8A4B22",
+      "title": "#8A4B22",
+      "text": "#0A1749",
+      "card": "#C4DB57",
+      "onAccent": "#FFFFFF",
+      "onFooter": "#FFFFFF",
+      "badge": "#8A4B22",
+      "badgeLabel": "#FFFFFF",
+      "badgeValue": "#FFFFFF",
+      "main": "#E8262B"
+    },
+    "footerWave": "sharp",
+    "facts": [
+      {
+        "label": "Região",
+        "value": "Sul e Sudeste"
+      },
+      {
+        "label": "Bioma",
+        "value": "Mata Atlântica"
+      },
+      {
+        "label": "Origem",
+        "value": "Guarani"
+      }
+    ],
+    "sections": [
+      {
+        "title": "A LENDA",
+        "icon": "book",
+        "kind": "dropcap",
+        "text": "O Saci-Pererê é um **menino negro de uma perna só** que vive na mata. Brincalhão, ele adora **pregar peças** em quem passa pelo seu caminho, sumindo e aparecendo dentro de **redemoinhos de vento**.",
+        "quote": {
+          "text": "Onde tem redemoinho, tem Saci.",
+          "source": "Dito popular"
+        },
+        "showFacts": true
+      },
+      {
+        "title": "ORIGEM",
+        "icon": "map-point",
+        "kind": "dropcap",
+        "text": "A hipótese mais aceita é que o Saci nasceu entre os **povos Guarani** do Sul do Brasil, parente do **Yasy Yateré** contado no Paraguai e na Argentina. Ao se espalhar pelo país, a figura ganhou **traços africanos e europeus**, como a pele negra, o cachimbo e o gorro vermelho. Os primeiros registros escritos são do **século XIX**."
+      },
+      {
+        "title": "COMO RECONHECER",
+        "icon": "eye",
+        "kind": "traits",
+        "traits": [
+          {
+            "text": "Tem **uma perna só** e anda pulando",
+            "icon": "walking"
+          },
+          {
+            "text": "Usa um **gorro vermelho** que lhe dá poderes",
+            "icon": "magic-wand"
+          },
+          {
+            "text": "Fuma um **cachimbo**",
+            "icon": "fire"
+          },
+          {
+            "text": "Aparece no meio de **redemoinhos de vento**",
+            "icon": "tornado"
+          }
+        ],
+        "mosaic": true
+      },
+      {
+        "title": "CURIOSIDADES",
+        "icon": "lightbulb",
+        "kind": "numbered",
+        "items": [
+          "**31 de outubro** é comemorado como o Dia do Saci",
+          "Diz a lenda que ele pode ser preso com uma **peneira** jogada sobre o redemoinho",
+          "Em 1917, **Monteiro Lobato** reuniu relatos de leitores de todo o país sobre o Saci, publicados em livro no ano seguinte"
+        ]
+      }
+    ],
+    "video": {
+      "id": "dQw4w9WgXcQ",
+      "intro": "Este episódio faz parte de Juro que Vi, série animada que reconta lendas do folclore brasileiro a partir de relatos de quem diz ter visto as criaturas de perto."
+    },
+    "references": [
+      {
+        "title": "Dicionário do Folclore Brasileiro",
+        "author": "Luís da Câmara Cascudo",
+        "description": "Verbete \"Saci\". Obra de referência sobre mitos e costumes populares, publicada em 1954."
+      },
+      {
+        "title": "O Saci-Pererê: resultado de um inquérito",
+        "author": "Monteiro Lobato",
+        "description": "Coletânea de depoimentos de leitores sobre o Saci, publicada em 1918."
+      },
+      {
+        "title": "Qual a origem do traquinas Saci Pererê?",
+        "author": "Companhia das Letras",
+        "description": "Artigo do Blog da Letrinhas sobre as origens da lenda.",
+        "url": "https://www.companhiadasletras.com.br/blogDaLetrinhas/Post/4754/qual-a-origem-do-traquinas-saci-perere"
+      }
+    ],
+    "decorations": [
+      {
+        "shape": "burst",
+        "size": 64,
+        "left": 14,
+        "top": 390,
+        "rotate": -12,
+        "color": "#E8262B"
+      },
+      {
+        "shape": "burst",
+        "size": 40,
+        "left": 136,
+        "top": 456,
+        "rotate": 14,
+        "color": "#8A4B22"
+      },
+      {
+        "shape": "star",
+        "size": 30,
+        "left": 96,
+        "top": 384,
+        "color": "#E8262B"
+      },
+      {
+        "shape": "star",
+        "size": 20,
+        "left": 88,
+        "top": 466,
+        "color": "#8A4B22"
+      },
+      {
+        "shape": "star",
+        "size": 14,
+        "left": 150,
+        "top": 410,
+        "color": "#E8262B"
+      },
+      {
+        "shape": "burst",
+        "size": 34,
+        "left": 230,
+        "top": 392,
+        "rotate": -8,
+        "color": "#8A4B22"
+      },
+      {
+        "shape": "star",
+        "size": 18,
+        "left": 272,
+        "top": 420,
+        "color": "#E8262B"
+      }
+    ],
+    "hero": {
+      "height": 500,
+      "top": 0,
+      "right": -100,
+      "rotate": 0
+    }
+  },
+  {
+    "id": "curupira",
+    "name": "CURUPIRA",
+    "kicker": "LENDA DO",
+    "titleLines": [
+      "CURU-",
+      "PIRA"
+    ],
+    "nickname": "O guardião",
+    "biomes": [
+      "amazonia",
+      "mata-atlantica"
+    ],
+    "theme": {
+      "background": "#E0701D",
+      "surface": "#C9600F",
+      "footer": "#8F4007",
+      "accent": "#C4DB57",
+      "title": "#FFFFFF",
+      "text": "#FFFFFF",
+      "card": "#E0701D",
+      "onAccent": "#FFFFFF",
+      "onFooter": "#FFFFFF",
+      "badge": "#0A1749",
+      "badgeLabel": "#FFFFFF",
+      "badgeValue": "#FFFFFF",
+      "footerAccent": "#C4DB57",
+      "main": "#E0701D"
+    },
+    "footerWave": "soft",
+    "facts": [
+      {
+        "label": "Região",
+        "value": "Norte e todo o país"
+      },
+      {
+        "label": "Bioma",
+        "value": "Amazônia"
+      },
+      {
+        "label": "Origem",
+        "value": "Tupi"
+      }
+    ],
+    "sections": [
+      {
+        "title": "A LENDA",
+        "icon": "book",
+        "kind": "dropcap",
+        "text": "O Curupira é o **protetor das matas e dos animais**. Pequeno, de cabelos cor de fogo e **pés virados para trás**, ele engana caçadores e lenhadores com **rastros falsos** e assobios, fazendo com que se percam na floresta.",
+        "showFacts": true
+      },
+      {
+        "title": "ORIGEM",
+        "icon": "map-point",
+        "kind": "dropcap",
+        "text": "É uma das lendas brasileiras com registro escrito mais antigo: o padre **José de Anchieta** já mencionava o Curupira em uma carta de **1560**, como um ser temido pelos indígenas. O mito é de **origem tupi** e se espalhou por todo o país."
+      },
+      {
+        "title": "COMO RECONHECER",
+        "icon": "eye",
+        "kind": "traits",
+        "traits": [
+          {
+            "text": "Tem os **pés virados para trás**",
+            "icon": "paw"
+          },
+          {
+            "text": "Tem **cabelos vermelhos** como fogo",
+            "icon": "bonfire"
+          },
+          {
+            "text": "Protege a **mata e os animais**",
+            "icon": "shield"
+          },
+          {
+            "text": "**Confunde** quem entra na floresta para destruir",
+            "icon": "leaf"
+          }
+        ],
+        "mosaic": true
+      },
+      {
+        "title": "CURIOSIDADES",
+        "icon": "lightbulb",
+        "kind": "numbered",
+        "items": [
+          "Seus rastros apontam para o **lado contrário** de onde ele foi",
+          "Conta-se que caçadores deixavam **oferendas**, como fumo, para ter passagem livre na mata",
+          "Em algumas regiões ele aparece montado em um **porco-do-mato**"
+        ]
+      }
+    ],
+    "video": {
+      "id": "dQw4w9WgXcQ",
+      "intro": "Este episódio faz parte de Juro que Vi, série animada que reconta lendas do folclore brasileiro a partir de relatos de quem diz ter visto as criaturas de perto."
+    },
+    "references": [
+      {
+        "title": "Dicionário do Folclore Brasileiro",
+        "author": "Luís da Câmara Cascudo",
+        "description": "Verbete \"Curupira\". Obra de referência sobre mitos e costumes populares, publicada em 1954."
+      },
+      {
+        "title": "Carta de São Vicente",
+        "author": "José de Anchieta",
+        "description": "Carta de 1560 com um dos primeiros registros escritos do Curupira."
+      }
+    ],
+    "decorations": [
+      {
+        "shape": "sunburst",
+        "size": 88,
+        "left": 6,
+        "top": 306,
+        "rotate": 0,
+        "color": "#E0701D"
+      },
+      {
+        "shape": "burst",
+        "size": 60,
+        "left": 110,
+        "top": 300,
+        "rotate": -12,
+        "color": "#C4DB57"
+      },
+      {
+        "shape": "burst",
+        "size": 38,
+        "left": 100,
+        "top": 376,
+        "rotate": 18,
+        "color": "#E0701D"
+      },
+      {
+        "shape": "sunburst",
+        "size": 56,
+        "left": 150,
+        "top": 400,
+        "rotate": 0,
+        "color": "#C4DB57"
+      },
+      {
+        "shape": "burst",
+        "size": 46,
+        "left": 20,
+        "top": 418,
+        "rotate": -6,
+        "color": "#E0701D"
+      },
+      {
+        "shape": "burst",
+        "size": 30,
+        "left": 220,
+        "top": 462,
+        "rotate": 24,
+        "color": "#C4DB57"
+      }
+    ],
+    "hero": {
+      "height": 440,
+      "top": 0,
+      "right": -100,
+      "rotate": -5
+    }
+  },
+  {
+    "id": "iara",
+    "name": "IARA",
+    "kicker": "LENDA DA",
+    "titleLines": [
+      "IARA"
+    ],
+    "nickname": "A rainha das águas",
+    "biomes": [
+      "amazonia"
+    ],
+    "theme": {
+      "background": "#0F52FB",
+      "surface": "#0C43D1",
+      "footer": "#082C8C",
+      "accent": "#F24AF6",
+      "title": "#FFFFFF",
+      "text": "#FFFFFF",
+      "card": "#0F52FB",
+      "onAccent": "#0A1749",
+      "onFooter": "#FFFFFF",
+      "badge": "#0A1749",
+      "badgeLabel": "#FFFFFF",
+      "badgeValue": "#FFFFFF",
+      "footerAccent": "#C4DB57",
+      "main": "#0F52FB"
+    },
+    "footerWave": "round",
+    "facts": [
+      {
+        "label": "Região",
+        "value": "Norte"
+      },
+      {
+        "label": "Bioma",
+        "value": "Amazônia"
+      },
+      {
+        "label": "Origem",
+        "value": "Indígena e europeia"
+      }
+    ],
+    "sections": [
+      {
+        "title": "A LENDA",
+        "icon": "book",
+        "kind": "dropcap",
+        "text": "A Iara é a **senhora das águas doces**. **Metade mulher, metade peixe**, ela vive nos rios e encanta com **seu canto** quem se aproxima da margem, levando os enfeitiçados para o fundo.",
+        "showFacts": true
+      },
+      {
+        "title": "ORIGEM",
+        "icon": "map-point",
+        "kind": "dropcap",
+        "text": "O nome vem do **tupi** e costuma ser traduzido como \"senhora das águas\". Estudiosos como Câmara Cascudo defendem que a figura da sereia bonita e sedutora é de **influência europeia**, somada a **mitos indígenas** mais antigos sobre seres dos rios."
+      },
+      {
+        "title": "COMO RECONHECER",
+        "icon": "eye",
+        "kind": "traits",
+        "traits": [
+          {
+            "text": "É **metade mulher, metade peixe**",
+            "icon": "water"
+          },
+          {
+            "text": "Tem um **canto** que enfeitiça",
+            "icon": "music-note"
+          },
+          {
+            "text": "Penteia os cabelos se olhando no **espelho**",
+            "icon": "mirror"
+          },
+          {
+            "text": "Aparece **ao entardecer**, nas margens dos rios",
+            "icon": "moon"
+          }
+        ],
+        "mosaic": true
+      },
+      {
+        "title": "CURIOSIDADES",
+        "icon": "lightbulb",
+        "kind": "numbered",
+        "items": [
+          "Também é chamada de **Uiara** ou **Mãe-d'Água**",
+          "Diz a lenda que quem escapa do seu encanto fica perturbado e precisa de um **pajé** para se curar",
+          "É uma das lendas mais conhecidas da **região amazônica**"
+        ]
+      }
+    ],
+    "video": {
+      "id": "dQw4w9WgXcQ",
+      "intro": "Este episódio faz parte de Juro que Vi, série animada que reconta lendas do folclore brasileiro a partir de relatos de quem diz ter visto as criaturas de perto."
+    },
+    "references": [
+      {
+        "title": "Dicionário do Folclore Brasileiro",
+        "author": "Luís da Câmara Cascudo",
+        "description": "Verbetes \"Iara\" e \"Mãe-d'Água\". Obra de referência sobre mitos e costumes populares, publicada em 1954."
+      },
+      {
+        "title": "Geografia dos Mitos Brasileiros",
+        "author": "Luís da Câmara Cascudo",
+        "description": "Estudo sobre a distribuição dos mitos pelo território brasileiro, publicado em 1947."
+      }
+    ],
+    "decorations": [
+      {
+        "shape": "flower",
+        "size": 84,
+        "left": 10,
+        "top": 228,
+        "rotate": -18,
+        "color": "#0F52FB"
+      },
+      {
+        "shape": "star",
+        "size": 36,
+        "left": 120,
+        "top": 214,
+        "color": "#F24AF6"
+      },
+      {
+        "shape": "flower",
+        "size": 62,
+        "left": 150,
+        "top": 300,
+        "rotate": 10,
+        "color": "#0F52FB"
+      },
+      {
+        "shape": "star",
+        "size": 28,
+        "left": 96,
+        "top": 332,
+        "color": "#F24AF6"
+      },
+      {
+        "shape": "flower",
+        "size": 50,
+        "left": 4,
+        "top": 376,
+        "rotate": -14,
+        "color": "#0F52FB"
+      },
+      {
+        "shape": "star",
+        "size": 40,
+        "left": 196,
+        "top": 462,
+        "color": "#F24AF6"
+      },
+      {
+        "shape": "star",
+        "size": 24,
+        "left": 244,
+        "top": 436,
+        "color": "#0F52FB"
+      },
+      {
+        "shape": "flower",
+        "size": 44,
+        "left": 300,
+        "top": 446,
+        "rotate": 20,
+        "color": "#F24AF6"
+      }
+    ],
+    "hero": {
+      "height": 380,
+      "top": 20,
+      "right": -110,
+      "rotate": 0
+    }
+  },
+  {
+    "id": "cuca",
+    "name": "CUCA",
+    "kicker": "LENDA DA",
+    "titleLines": [
+      "CUCA"
+    ],
+    "nickname": "A vilã das cantigas",
+    "biomes": [],
+    "theme": {
+      "background": "#F24BF0",
+      "surface": "#DC38DA",
+      "footer": "#9C1F9A",
+      "accent": "#F2822F",
+      "title": "#FFFFFF",
+      "text": "#FFFFFF",
+      "card": "#F24BF0",
+      "onAccent": "#FFFFFF",
+      "onFooter": "#FFFFFF",
+      "badge": "#0A1749",
+      "badgeLabel": "#0A1749",
+      "badgeValue": "#0A1749",
+      "main": "#C4DB57"
+    },
+    "footerWave": "sharp",
+    "facts": [
+      {
+        "label": "Região",
+        "value": "Todo o Brasil"
+      },
+      {
+        "label": "Bioma",
+        "value": "Vários"
+      },
+      {
+        "label": "Origem",
+        "value": "Portuguesa"
+      }
+    ],
+    "sections": [
+      {
+        "title": "A LENDA",
+        "icon": "book",
+        "kind": "dropcap",
+        "text": "A Cuca é uma **bruxa velha** que rouba as **crianças que não querem dormir**. Ela passa as noites acordada, vigiando as casas, e é presença certa nas **cantigas de ninar**.",
+        "quote": {
+          "text": "Dorme, neném, que a Cuca vem pegar.",
+          "source": "Cantiga de ninar"
+        },
+        "showFacts": true
+      },
+      {
+        "title": "ORIGEM",
+        "icon": "map-point",
+        "kind": "dropcap",
+        "text": "A Cuca veio de **Portugal e da Espanha**, onde a Coca era um ser assustador usado para amedrontar crianças, parente do **bicho-papão**. No Brasil, ganhou a **forma de jacaré** que conhecemos hoje principalmente a partir das histórias do **Sítio do Picapau Amarelo**, de Monteiro Lobato."
+      },
+      {
+        "title": "COMO RECONHECER",
+        "icon": "eye",
+        "kind": "traits",
+        "traits": [
+          {
+            "text": "É uma bruxa com **corpo de jacaré**",
+            "icon": "ghost"
+          },
+          {
+            "text": "Aparece **à noite**, na hora de dormir",
+            "icon": "moon-sleep"
+          },
+          {
+            "text": "Quase **nunca dorme**",
+            "icon": "eye"
+          },
+          {
+            "text": "Leva embora as **crianças desobedientes**",
+            "icon": "danger-triangle"
+          }
+        ],
+        "mosaic": true
+      },
+      {
+        "title": "CURIOSIDADES",
+        "icon": "lightbulb",
+        "kind": "numbered",
+        "items": [
+          "Em Portugal existe a tradição da **Coca**, um dragão que aparece em festas populares",
+          "Dizem que ela dorme apenas uma noite a cada **sete anos**",
+          "Ficou famosa na televisão como vilã do **Sítio do Picapau Amarelo**"
+        ]
+      }
+    ],
+    "video": {
+      "id": "dQw4w9WgXcQ",
+      "intro": "Este episódio faz parte de Juro que Vi, série animada que reconta lendas do folclore brasileiro a partir de relatos de quem diz ter visto as criaturas de perto."
+    },
+    "references": [
+      {
+        "title": "Dicionário do Folclore Brasileiro",
+        "author": "Luís da Câmara Cascudo",
+        "description": "Verbetes \"Cuca\" e \"Coca\". Obra de referência sobre mitos e costumes populares, publicada em 1954."
+      },
+      {
+        "title": "O Saci",
+        "author": "Monteiro Lobato",
+        "description": "Livro de 1921 da série do Sítio do Picapau Amarelo, que popularizou a Cuca em forma de jacaré."
+      }
+    ],
+    "decorations": [
+      {
+        "shape": "moon",
+        "size": 84,
+        "left": 10,
+        "top": 228,
+        "rotate": -18,
+        "color": "#C4DB57"
+      },
+      {
+        "shape": "star",
+        "size": 36,
+        "left": 120,
+        "top": 214,
+        "color": "#F2822F"
+      },
+      {
+        "shape": "burst",
+        "size": 62,
+        "left": 150,
+        "top": 300,
+        "rotate": 10,
+        "color": "#C4DB57"
+      },
+      {
+        "shape": "star",
+        "size": 28,
+        "left": 96,
+        "top": 332,
+        "color": "#F2822F"
+      },
+      {
+        "shape": "burst",
+        "size": 50,
+        "left": 4,
+        "top": 376,
+        "rotate": -14,
+        "color": "#C4DB57"
+      },
+      {
+        "shape": "star",
+        "size": 40,
+        "left": 196,
+        "top": 462,
+        "color": "#F2822F"
+      },
+      {
+        "shape": "star",
+        "size": 24,
+        "left": 244,
+        "top": 436,
+        "color": "#C4DB57"
+      },
+      {
+        "shape": "burst",
+        "size": 44,
+        "left": 300,
+        "top": 446,
+        "rotate": 20,
+        "color": "#F2822F"
+      }
+    ],
+    "hero": {
+      "height": 380,
+      "top": 20,
+      "right": -80,
+      "rotate": -8
+    }
+  },
+  {
+    "id": "mula-sem-cabeca",
+    "name": "MULA SEM CABEÇA",
+    "kicker": "LENDA DA",
+    "titleLines": [
+      "MULA",
+      "SEM",
+      "CABE-",
+      "ÇA"
+    ],
+    "nickname": "O fogo galopante",
+    "biomes": [],
+    "theme": {
+      "background": "#E8262B",
+      "surface": "#C91D22",
+      "footer": "#8E1216",
+      "accent": "#F2822F",
+      "title": "#FFFFFF",
+      "text": "#FFFFFF",
+      "card": "#E8262B",
+      "onAccent": "#FFFFFF",
+      "onFooter": "#FFFFFF",
+      "badge": "#0A1749",
+      "badgeLabel": "#FFFFFF",
+      "badgeValue": "#FFFFFF",
+      "footerAccent": "#F2822F",
+      "main": "#E8262B"
+    },
+    "footerWave": "sharp",
+    "facts": [
+      {
+        "label": "Região",
+        "value": "Interior de todo o país"
+      },
+      {
+        "label": "Bioma",
+        "value": "Vários"
+      },
+      {
+        "label": "Origem",
+        "value": "Ibérica"
+      }
+    ],
+    "sections": [
+      {
+        "title": "A LENDA",
+        "icon": "book",
+        "kind": "dropcap",
+        "text": "A Mula sem Cabeça é uma **mulher amaldiçoada** que, nas noites de quinta para sexta-feira, se transforma em uma **mula com fogo no lugar da cabeça**. Ela galopa pelos campos relinchando e assustando quem cruza o seu caminho até o cantar do galo.",
+        "showFacts": true
+      },
+      {
+        "title": "ORIGEM",
+        "icon": "map-point",
+        "kind": "dropcap",
+        "text": "A lenda chegou ao Brasil com os **colonizadores portugueses e espanhóis** e se espalhou pelo interior. Ela está ligada à **moral religiosa** do período colonial: a maldição recai sobre a mulher que se envolve com um padre."
+      },
+      {
+        "title": "COMO RECONHECER",
+        "icon": "eye",
+        "kind": "traits",
+        "traits": [
+          {
+            "text": "Solta **fogo** pelo pescoço",
+            "icon": "flame"
+          },
+          {
+            "text": "Galopa **à noite**, de quinta para sexta",
+            "icon": "moon-stars"
+          },
+          {
+            "text": "Tem **cascos** que soltam faíscas",
+            "icon": "running"
+          },
+          {
+            "text": "Some ao **cantar do galo**",
+            "icon": "sun"
+          }
+        ],
+        "mosaic": true
+      },
+      {
+        "title": "CURIOSIDADES",
+        "icon": "lightbulb",
+        "kind": "numbered",
+        "items": [
+          "Diz a lenda que o feitiço se quebra quando alguém **tira o freio** da mula",
+          "Também é chamada de **burrinha-de-padre** em algumas regiões",
+          "Para se proteger, recomenda-se **esconder os olhos e as unhas** quando ela passa"
+        ]
+      }
+    ],
+    "video": {
+      "id": "dQw4w9WgXcQ",
+      "intro": "Este episódio faz parte de Juro que Vi, série animada que reconta lendas do folclore brasileiro a partir de relatos de quem diz ter visto as criaturas de perto."
+    },
+    "references": [
+      {
+        "title": "Dicionário do Folclore Brasileiro",
+        "author": "Luís da Câmara Cascudo",
+        "description": "Verbete \"Mula sem cabeça\". Obra de referência sobre mitos e costumes populares, publicada em 1954."
+      },
+      {
+        "title": "Geografia dos Mitos Brasileiros",
+        "author": "Luís da Câmara Cascudo",
+        "description": "Estudo sobre a distribuição dos mitos pelo território brasileiro, publicado em 1947."
+      }
+    ],
+    "decorations": [
+      {
+        "shape": "fire",
+        "size": 60,
+        "left": 40,
+        "top": 436,
+        "rotate": -6,
+        "color": "#E8262B",
+        "coreColor": "#F2822F"
+      }
+    ],
+    "hero": {
+      "height": 500,
+      "top": 0,
+      "right": -260,
+      "rotate": 0
+    }
+  },
+  {
+    "id": "boi-bumba",
+    "name": "BOI-BUMBÁ",
+    "kicker": "FESTA DO",
+    "titleLines": [
+      "BOI-",
+      "BUMBÁ"
+    ],
+    "nickname": "O renascido",
+    "biomes": [
+      "amazonia"
+    ],
+    "theme": {
+      "background": "#8A4B22",
+      "surface": "#74401C",
+      "footer": "#4F2A12",
+      "accent": "#F2822F",
+      "title": "#FFFFFF",
+      "text": "#FFFFFF",
+      "card": "#8A4B22",
+      "onAccent": "#0A1749",
+      "onFooter": "#FFFFFF",
+      "badge": "#F2822F",
+      "badgeLabel": "#FFFFFF",
+      "badgeValue": "#FFFFFF",
+      "footerAccent": "#F2822F",
+      "main": "#8A4B22"
+    },
+    "footerWave": "soft",
+    "facts": [
+      {
+        "label": "Região",
+        "value": "Norte e Nordeste"
+      },
+      {
+        "label": "Bioma",
+        "value": "Amazônia"
+      },
+      {
+        "label": "Origem",
+        "value": "Século XVIII"
+      }
+    ],
+    "sections": [
+      {
+        "title": "A LENDA",
+        "icon": "book",
+        "kind": "dropcap",
+        "text": "O Boi-Bumbá conta a história de **Mãe Catirina**, que, grávida, deseja comer a língua do boi mais bonito da fazenda. Seu marido, **Pai Francisco**, mata o animal para satisfazê-la. Com a ajuda de pajés e curandeiros, o **boi ressuscita**, e a festa celebra o seu renascimento.",
+        "showFacts": true
+      },
+      {
+        "title": "ORIGEM",
+        "icon": "map-point",
+        "kind": "dropcap",
+        "text": "A brincadeira surgiu no **século XVIII**, no ciclo do gado, e mistura **tradições indígenas, africanas e europeias**. No Maranhão é chamada de **Bumba meu boi**; no Amazonas, de **Boi-Bumbá**, com o famoso festival de Parintins."
+      },
+      {
+        "title": "COMO RECONHECER",
+        "icon": "eye",
+        "kind": "traits",
+        "traits": [
+          {
+            "text": "Um **boi enfeitado** com bordados e fitas",
+            "icon": "crown"
+          },
+          {
+            "text": "Muita **música e dança** ao redor dele",
+            "icon": "music-notes"
+          },
+          {
+            "text": "Personagens como **Pai Francisco** e **Mãe Catirina**",
+            "icon": "masks"
+          },
+          {
+            "text": "A **morte e a ressurreição** do boi",
+            "icon": "heart"
+          }
+        ],
+        "mosaic": true
+      },
+      {
+        "title": "CURIOSIDADES",
+        "icon": "lightbulb",
+        "kind": "numbered",
+        "items": [
+          "Em **Parintins**, os bois **Garantido** (vermelho) e **Caprichoso** (azul) disputam o festival todo ano",
+          "O Complexo Cultural do Bumba meu boi do Maranhão é **Patrimônio Cultural do Brasil**, registrado pelo **Iphan**",
+          "Em 2019, a **Unesco** o reconheceu como Patrimônio Cultural Imaterial da Humanidade"
+        ]
+      }
+    ],
+    "video": {
+      "id": "dQw4w9WgXcQ",
+      "intro": "Este episódio faz parte de Juro que Vi, série animada que reconta lendas do folclore brasileiro a partir de relatos de quem diz ter visto as criaturas de perto."
+    },
+    "references": [
+      {
+        "title": "Complexo Cultural do Bumba meu boi do Maranhão",
+        "author": "Iphan",
+        "description": "Registro do bem como Patrimônio Cultural do Brasil, com dossiê sobre sua história."
+      },
+      {
+        "title": "Dicionário do Folclore Brasileiro",
+        "author": "Luís da Câmara Cascudo",
+        "description": "Verbete \"Bumba meu boi\". Obra de referência sobre mitos e costumes populares, publicada em 1954."
+      }
+    ],
+    "decorations": [
+      {
+        "shape": "burst",
+        "size": 80,
+        "left": 6,
+        "top": 304,
+        "rotate": -12,
+        "color": "#8A4B22"
+      },
+      {
+        "shape": "star",
+        "size": 40,
+        "left": 104,
+        "top": 300,
+        "color": "#F2822F"
+      },
+      {
+        "shape": "flower",
+        "size": 54,
+        "left": 120,
+        "top": 372,
+        "rotate": 14,
+        "color": "#8A4B22"
+      },
+      {
+        "shape": "star",
+        "size": 26,
+        "left": 70,
+        "top": 396,
+        "color": "#F2822F"
+      },
+      {
+        "shape": "burst",
+        "size": 46,
+        "left": 10,
+        "top": 420,
+        "rotate": 18,
+        "color": "#8A4B22"
+      },
+      {
+        "shape": "flower",
+        "size": 34,
+        "left": 180,
+        "top": 452,
+        "rotate": -20,
+        "color": "#F2822F"
+      }
+    ],
+    "hero": {
+      "height": 380,
+      "top": 40,
+      "right": -150,
+      "rotate": 0
+    }
+  },
+  {
+    "id": "capelobo",
+    "name": "CAPELOBO",
+    "kicker": "LENDA DO",
+    "titleLines": [
+      "CAPE-",
+      "LOBO"
+    ],
+    "nickname": "A fera",
+    "biomes": [
+      "amazonia",
+      "cerrado"
+    ],
+    "theme": {
+      "background": "#0A1749",
+      "surface": "#13235E",
+      "footer": "#050B26",
+      "accent": "#C4DB57",
+      "title": "#FFFFFF",
+      "text": "#FFFFFF",
+      "card": "#0A1749",
+      "onAccent": "#0A1749",
+      "onFooter": "#FFFFFF",
+      "badge": "#C4DB57",
+      "badgeLabel": "#FFFFFF",
+      "badgeValue": "#FFFFFF",
+      "footerAccent": "#C4DB57",
+      "main": "#F2822F"
+    },
+    "footerWave": "sharp",
+    "facts": [
+      {
+        "label": "Região",
+        "value": "Maranhão e Pará"
+      },
+      {
+        "label": "Bioma",
+        "value": "Amazônia e Cerrado"
+      },
+      {
+        "label": "Origem",
+        "value": "Indígena"
+      }
+    ],
+    "sections": [
+      {
+        "title": "A LENDA",
+        "icon": "book",
+        "kind": "dropcap",
+        "text": "O Capelobo é uma **fera noturna** com corpo de homem coberto de pelos e **focinho de anta ou de tamanduá**. Ele ronda acampamentos e aldeias à noite atrás de cães, gatos e pessoas desprevenidas.",
+        "showFacts": true
+      },
+      {
+        "title": "ORIGEM",
+        "icon": "map-point",
+        "kind": "dropcap",
+        "text": "É uma lenda de **origem indígena**, contada principalmente no **Maranhão e no Pará**. Câmara Cascudo registra o Capelobo entre os mitos do Norte, ligado aos medos dos caminhos noturnos na mata."
+      },
+      {
+        "title": "COMO RECONHECER",
+        "icon": "eye",
+        "kind": "traits",
+        "traits": [
+          {
+            "text": "Tem **corpo de homem** coberto de pelos",
+            "icon": "bone"
+          },
+          {
+            "text": "Tem **focinho comprido**, como o de uma anta",
+            "icon": "danger"
+          },
+          {
+            "text": "Anda **à noite** pelas aldeias",
+            "icon": "moon"
+          },
+          {
+            "text": "Solta **gritos assustadores** na mata",
+            "icon": "siren"
+          }
+        ],
+        "mosaic": true
+      },
+      {
+        "title": "CURIOSIDADES",
+        "icon": "lightbulb",
+        "kind": "numbered",
+        "items": [
+          "Diz a lenda que ele só pode ser derrotado com um golpe **no umbigo**",
+          "Em algumas versões, ele surge de um **velho pajé** transformado em fera",
+          "É um dos mitos menos conhecidos fora do **Norte e Nordeste**"
+        ]
+      }
+    ],
+    "video": {
+      "id": "dQw4w9WgXcQ",
+      "intro": "Este episódio faz parte de Juro que Vi, série animada que reconta lendas do folclore brasileiro a partir de relatos de quem diz ter visto as criaturas de perto."
+    },
+    "references": [
+      {
+        "title": "Dicionário do Folclore Brasileiro",
+        "author": "Luís da Câmara Cascudo",
+        "description": "Verbete \"Capelobo\". Obra de referência sobre mitos e costumes populares, publicada em 1954."
+      },
+      {
+        "title": "Geografia dos Mitos Brasileiros",
+        "author": "Luís da Câmara Cascudo",
+        "description": "Estudo sobre a distribuição dos mitos pelo território brasileiro, publicado em 1947."
+      }
+    ],
+    "decorations": [
+      {
+        "shape": "drop",
+        "size": 78,
+        "left": 4,
+        "top": 300,
+        "rotate": -14,
+        "color": "#F2822F"
+      },
+      {
+        "shape": "dot",
+        "size": 40,
+        "left": 150,
+        "top": 310,
+        "color": "#C4DB57"
+      },
+      {
+        "shape": "dot",
+        "size": 50,
+        "left": 96,
+        "top": 420,
+        "color": "#F2822F"
+      },
+      {
+        "shape": "dot",
+        "size": 28,
+        "left": 30,
+        "top": 446,
+        "color": "#C4DB57"
+      },
+      {
+        "shape": "dot",
+        "size": 22,
+        "left": 230,
+        "top": 470,
+        "color": "#F2822F"
+      }
+    ],
+    "hero": {
+      "height": 380,
+      "top": 60,
+      "right": -130,
+      "rotate": -5
+    }
+  },
+  {
+    "id": "boitata",
+    "name": "BOITATÁ",
+    "kicker": "LENDA DO",
+    "titleLines": [
+      "BOI-",
+      "TATÁ"
+    ],
+    "nickname": "A cobra de fogo",
+    "biomes": [
+      "mata-atlantica",
+      "pampa"
+    ],
+    "theme": {
+      "background": "#F2822F",
+      "surface": "#E0701D",
+      "footer": "#A84E0C",
+      "accent": "#C4DB57",
+      "title": "#0A1749",
+      "text": "#0A1749",
+      "card": "#F2822F",
+      "onAccent": "#FFFFFF",
+      "onFooter": "#FFFFFF",
+      "badge": "#0F52FB",
+      "badgeLabel": "#FFFFFF",
+      "badgeValue": "#FFFFFF",
+      "main": "#0F52FB"
+    },
+    "footerWave": "sharp",
+    "facts": [
+      {
+        "label": "Região",
+        "value": "Sul e todo o país"
+      },
+      {
+        "label": "Bioma",
+        "value": "Mata Atlântica e Pampa"
+      },
+      {
+        "label": "Origem",
+        "value": "Tupi"
+      }
+    ],
+    "sections": [
+      {
+        "title": "A LENDA",
+        "icon": "book",
+        "kind": "dropcap",
+        "text": "O Boitatá é uma **enorme cobra de fogo** que vive nos campos e nas matas. Ele **protege a natureza** contra quem provoca queimadas, perseguindo os culpados com seus olhos brilhantes.",
+        "showFacts": true
+      },
+      {
+        "title": "ORIGEM",
+        "icon": "map-point",
+        "kind": "dropcap",
+        "text": "O nome vem do tupi: **mboi** quer dizer cobra, e **tatá**, fogo. O padre **José de Anchieta** já registrava em **1560** o \"baetatá\", uma luz de fogo que corria pelos campos, o que faz dele um dos mitos mais antigos do Brasil."
+      },
+      {
+        "title": "COMO RECONHECER",
+        "icon": "eye",
+        "kind": "traits",
+        "traits": [
+          {
+            "text": "É uma **cobra feita de fogo**",
+            "icon": "flame"
+          },
+          {
+            "text": "Tem **olhos enormes** e brilhantes",
+            "icon": "eye"
+          },
+          {
+            "text": "Aparece como uma **luz que corre** nos campos à noite",
+            "icon": "moon-stars"
+          },
+          {
+            "text": "**Protege as matas** contra queimadas",
+            "icon": "shield"
+          }
+        ],
+        "mosaic": true
+      },
+      {
+        "title": "CURIOSIDADES",
+        "icon": "lightbulb",
+        "kind": "numbered",
+        "items": [
+          "Uma explicação para a lenda é o **fogo-fátuo**, luz que surge da queima de gases em brejos e cemitérios",
+          "No Sul, conta-se que ele sobreviveu a um **grande dilúvio** comendo os olhos dos animais mortos",
+          "Diz a lenda que, para escapar dele, é preciso **ficar parado** e fechar os olhos"
+        ]
+      }
+    ],
+    "video": {
+      "id": "dQw4w9WgXcQ",
+      "intro": "Este episódio faz parte de Juro que Vi, série animada que reconta lendas do folclore brasileiro a partir de relatos de quem diz ter visto as criaturas de perto."
+    },
+    "references": [
+      {
+        "title": "Dicionário do Folclore Brasileiro",
+        "author": "Luís da Câmara Cascudo",
+        "description": "Verbete \"Boitatá\". Obra de referência sobre mitos e costumes populares, publicada em 1954."
+      },
+      {
+        "title": "Carta de São Vicente",
+        "author": "José de Anchieta",
+        "description": "Carta de 1560 que menciona o \"baetatá\", um dos primeiros registros do mito."
+      }
+    ],
+    "decorations": [
+      {
+        "shape": "fire",
+        "size": 84,
+        "left": 8,
+        "top": 300,
+        "rotate": -10,
+        "color": "#0F52FB",
+        "coreColor": "#C4DB57"
+      },
+      {
+        "shape": "fire",
+        "size": 62,
+        "left": 120,
+        "top": 400,
+        "rotate": 10,
+        "color": "#C4DB57",
+        "coreColor": "#0F52FB"
+      }
+    ],
+    "hero": {
+      "height": 420,
+      "top": 20,
+      "right": -120,
+      "rotate": 0
+    }
+  },
+  {
+    "id": "boto",
+    "name": "BOTO",
+    "kicker": "LENDA DO",
+    "titleLines": [
+      "BOTO"
+    ],
+    "nickname": "O amor rosa",
+    "biomes": [
+      "amazonia"
+    ],
+    "theme": {
+      "background": "#F24BF0",
+      "surface": "#DC38DA",
+      "footer": "#9C1F9A",
+      "accent": "#0F52FB",
+      "title": "#FFFFFF",
+      "text": "#FFFFFF",
+      "card": "#F24BF0",
+      "onAccent": "#FFFFFF",
+      "onFooter": "#FFFFFF",
+      "badge": "#0F52FB",
+      "badgeLabel": "#FFFFFF",
+      "badgeValue": "#FFFFFF",
+      "main": "#F24AF6"
+    },
+    "footerWave": "round",
+    "facts": [
+      {
+        "label": "Região",
+        "value": "Norte"
+      },
+      {
+        "label": "Bioma",
+        "value": "Amazônia"
+      },
+      {
+        "label": "Origem",
+        "value": "Amazônica"
+      }
+    ],
+    "sections": [
+      {
+        "title": "A LENDA",
+        "icon": "book",
+        "kind": "dropcap",
+        "text": "Nas noites de festa, o **boto-cor-de-rosa** sai do rio e se transforma em um **homem elegante, vestido de branco** e de chapéu. Ele dança, conquista a moça mais bonita e, antes do amanhecer, volta para as águas.",
+        "showFacts": true
+      },
+      {
+        "title": "ORIGEM",
+        "icon": "map-point",
+        "kind": "dropcap",
+        "text": "A lenda nasceu entre os **povos ribeirinhos da Amazônia** e mistura crenças indígenas sobre os encantados dos rios com costumes trazidos pelos colonizadores, como as **festas juninas**."
+      },
+      {
+        "title": "COMO RECONHECER",
+        "icon": "eye",
+        "kind": "traits",
+        "traits": [
+          {
+            "text": "Usa **roupa branca** e um chapéu que nunca tira",
+            "icon": "crown"
+          },
+          {
+            "text": "Aparece nas **festas juninas**",
+            "icon": "confetti"
+          },
+          {
+            "text": "É um **ótimo dançarino** e muito galanteador",
+            "icon": "music-notes"
+          },
+          {
+            "text": "Volta para o **rio** antes do sol nascer",
+            "icon": "waterdrop"
+          }
+        ],
+        "mosaic": true
+      },
+      {
+        "title": "CURIOSIDADES",
+        "icon": "lightbulb",
+        "kind": "numbered",
+        "items": [
+          "O chapéu serve para esconder o **furo de respiração** que fica no alto da cabeça",
+          "O **boto-cor-de-rosa** existe de verdade: é o maior golfinho de rio do mundo",
+          "Na Amazônia, ele é tratado como um **encantado**, um ser que vive entre dois mundos"
+        ]
+      }
+    ],
+    "video": {
+      "id": "dQw4w9WgXcQ",
+      "intro": "Este episódio faz parte de Juro que Vi, série animada que reconta lendas do folclore brasileiro a partir de relatos de quem diz ter visto as criaturas de perto."
+    },
+    "references": [
+      {
+        "title": "Dicionário do Folclore Brasileiro",
+        "author": "Luís da Câmara Cascudo",
+        "description": "Verbete \"Boto\". Obra de referência sobre mitos e costumes populares, publicada em 1954."
+      },
+      {
+        "title": "Geografia dos Mitos Brasileiros",
+        "author": "Luís da Câmara Cascudo",
+        "description": "Estudo sobre a distribuição dos mitos pelo território brasileiro, publicado em 1947."
+      }
+    ],
+    "decorations": [
+      {
+        "shape": "flower",
+        "size": 86,
+        "left": 8,
+        "top": 226,
+        "rotate": -12,
+        "color": "#F24AF6"
+      },
+      {
+        "shape": "flower",
+        "size": 40,
+        "left": 116,
+        "top": 214,
+        "rotate": 20,
+        "color": "#0F52FB"
+      },
+      {
+        "shape": "flower",
+        "size": 60,
+        "left": 150,
+        "top": 300,
+        "rotate": 6,
+        "color": "#F24AF6"
+      },
+      {
+        "shape": "flower",
+        "size": 28,
+        "left": 92,
+        "top": 330,
+        "rotate": -30,
+        "color": "#0F52FB"
+      },
+      {
+        "shape": "flower",
+        "size": 52,
+        "left": 8,
+        "top": 380,
+        "rotate": 14,
+        "color": "#F24AF6"
+      },
+      {
+        "shape": "flower",
+        "size": 34,
+        "left": 196,
+        "top": 450,
+        "rotate": -8,
+        "color": "#0F52FB"
+      },
+      {
+        "shape": "flower",
+        "size": 46,
+        "left": 96,
+        "top": 446,
+        "rotate": 24,
+        "color": "#F24AF6"
+      },
+      {
+        "shape": "flower",
+        "size": 24,
+        "left": 250,
+        "top": 420,
+        "color": "#0F52FB"
+      }
+    ],
+    "hero": {
+      "height": 260,
+      "top": 100,
+      "right": -110,
+      "rotate": 45
+    }
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "name": "Eduardo Otávio",
+  "links": [
+    { "id": "site", "label": "Portfólio", "icon": "global", "url": "https://eduardo-octavio.vercel.app" },
+    { "id": "github", "label": "GitHub", "icon": "code", "url": "https://github.com/edoc-ps" }
+  ]
+}
