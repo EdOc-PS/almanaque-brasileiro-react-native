@@ -1,5 +1,5 @@
 import { RouteProp, useRoute } from '@react-navigation/native';
-import { useRef, useState } from 'react';
+import { ComponentRef, useRef, useState } from 'react';
 import {
   Image,
   LayoutChangeEvent,
@@ -47,8 +47,8 @@ import { ARC_HEADER_HEIGHT, ArcHeader } from '@layout/ArcHeader';
 import { ParallaxMosaic } from '@layout/ParallaxMosaic';
 import { ReferencesFooter } from '@layout/ReferencesFooter';
 import { HeroDecorations } from '@layout/HeroDecorations';
-
-const HERO_HEIGHT = 500;
+import { BottomNav } from '@layout/BottomNav';
+import { HERO_HEIGHT, styles } from './style';
 
 const VIDEO_TITLE = 'ASSISTA';
 
@@ -96,6 +96,7 @@ export function LegendContent({ character, images, progress, onClose }: LegendCo
   const contentTop = useRef(0);
   const sectionTops = useRef<number[]>([]);
   const scrollY = useSharedValue(0);
+  const scrollRef = useRef<ComponentRef<typeof Animated.ScrollView>>(null);
   const navigation = useAppNavigation();
   const dragStart = useRef(0);
   const headerTop = useSharedValue(0);
@@ -153,7 +154,9 @@ export function LegendContent({ character, images, progress, onClose }: LegendCo
   }));
 
   return (
+    <View style={[styles.screen, { backgroundColor: page.top }]}>
     <Animated.ScrollView
+      ref={scrollRef}
       style={[styles.screen, { backgroundColor: page.top }]}
       contentContainerStyle={styles.scrollContent}
       onScroll={onScroll}
@@ -348,90 +351,14 @@ export function LegendContent({ character, images, progress, onClose }: LegendCo
       </View>
 
     </Animated.ScrollView>
+
+      <BottomNav
+        floating
+        color={theme.main}
+        active="legend"
+        onTop={() => scrollRef.current?.scrollTo({ y: 0, animated: true })}
+        onChat={() => navigation.navigate('Chat', { characterId: character.id })}
+      />
+    </View>
   );
 }
-
-const styles = StyleSheet.create({
-  screen: {
-    flex: 1,
-  },
-  scrollContent: {
-    flexGrow: 1,
-  },
-  hero: {
-    height: HERO_HEIGHT,
-    paddingLeft: 40,
-    paddingTop: 50,
-  },
-  heroImage: {
-    zIndex: 10,
-    position: 'absolute',
-  },
-  heroImageFill: {
-    width: '100%',
-    height: '100%',
-  },
-  heroDash: {
-    width: 28,
-    height: 4,
-    borderRadius: 2,
-    marginBottom: 12,
-  },
-  heroKicker: {
-    fontSize: 32,
-  },
-  heroName: {
-    fontSize: 80,
-    lineHeight: 80,
-  },
-  heroNickname: {
-    fontSize: 20,
-    marginTop: -12,
-    textTransform: 'uppercase',
-  },
-  body: {
-    flexGrow: 1,
-  },
-  sticky: {
-    zIndex: 10,
-  },
-  content: {
-    flexGrow: 1,
-    marginTop: -2,
-    paddingHorizontal: 40,
-    paddingTop: 20,
-    paddingBottom: 110,
-    gap: 20,
-  },
-  section: {
-    gap: 8,
-  },
-  paragraph: {
-    fontSize: 22,
-    lineHeight: 24,
-    textAlign: 'justify',
-  },
-  facts: {
-    gap: 4,
-    marginTop: 4,
-  },
-  factsRow: {
-    flexDirection: 'row',
-    gap: 6,
-  },
-  dropCap: {
-    fontSize: 80,
-  },
-  video: {
-    marginTop: 32,
-    marginBottom: 12,
-  },
-  videoBackdrop: {
-    position: 'absolute',
-    top: -5.6,
-    bottom: -5.6,
-    left: -4.5,
-    right: -4.5,
-    transform: [{ rotate: '-1.7deg' }],
-  },
-});

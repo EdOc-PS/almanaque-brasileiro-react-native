@@ -22,6 +22,7 @@ import { characterImages } from '@/database/images';
 import { LegendContent } from '@screens/Legend';
 import { GlobalText } from '@ui/GlobalText';
 import { page } from '@theme';
+import { styles } from './style';
 
 const SPRING = { damping: 26, stiffness: 170, overshootClamping: true };
 const OPEN_THRESHOLD = 0.35;
@@ -181,41 +182,3 @@ function Dot({ index, scrollX, width, color }: DotProps) {
 
   return <Animated.View style={[styles.dot, { backgroundColor: color }, style]} />;
 }
-
-const styles = StyleSheet.create({
-  screen: {
-    flex: 1,
-  },
-  page: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-    paddingHorizontal: 24,
-  },
-  name: {
-    fontSize: 56,
-    lineHeight: 60,
-    textAlign: 'center',
-  },
-  footer: {
-    position: 'absolute',
-    left: 0,
-    right: 0,
-    bottom: 0,
-    alignItems: 'center',
-    gap: 16,
-  },
-  dots: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
-  },
-  dot: {
-    height: 10,
-    borderRadius: 5,
-  },
-  hint: {
-    fontSize: 14,
-    letterSpacing: 1,
-  },
-});

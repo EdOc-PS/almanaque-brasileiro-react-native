@@ -13,12 +13,20 @@ export const palette = {
 
 export const page = {
   top: '#FFFFFF',
-  surface: '#F4F5F9',
-  bottom: '#D9DDE8',
-  footer: '#0A1749',
+  surface: '#F5F5F6',
+  bottom: '#D6D7DB',
+  footer: '#12141C',
   text: '#0A1749',
   card: '#FFFFFF',
-  line: '#E1E4EC',
+  line: '#E3E4E7',
+};
+
+export const chat = {
+  background: '#12141C',
+  surface: '#1F222D',
+  line: '#2A2E3B',
+  text: '#FFFFFF',
+  muted: '#9A9DAB',
 };
 
 export const colors = {
