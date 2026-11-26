@@ -17,7 +17,7 @@ import BarnabeFaceA from '@assets/images/barnabe/barnabe-1.png';
 import BarnabeFaceB from '@assets/images/barnabe/barnabe-2.png';
 import BarnabeAngry from '@assets/images/barnabe/barnabe-bravo.png';
 import BarnabeSurprised from '@assets/images/barnabe/barnabe-surpreso.png';
-import { ChatError, ChatMessage, ChatMood, sendChat } from '@/services/chat';
+import { ChatError, ChatMessage, ChatMood, sendChat, wakeServer } from '@/services/chat';
 import { StoredBubble, clearChat, loadChat, saveChat } from '@/services/chatStorage';
 import { TrashBinTrashIcon } from '@solar-icons/react-native/bold/trash-bin-trash';
 import { chat } from '@theme';
@@ -140,6 +140,11 @@ export function BarnabeChat({ onClose, characterId, characterName, color }: Barn
   const [cooldown, setCooldown] = useState(0);
   const [today] = useState(timestamp);
   const [restored, setRestored] = useState(false);
+  const [waking, setWaking] = useState(false);
+
+  useEffect(() => {
+    wakeServer();
+  }, []);
 
   useEffect(() => {
     let active = true;
@@ -196,7 +201,7 @@ export function BarnabeChat({ onClose, characterId, characterName, color }: Barn
     setCooldown(COOLDOWN_SECONDS);
 
     try {
-      const response = await sendChat({ characterId, messages: nextHistory, summary });
+      const response = await sendChat({ characterId, messages: nextHistory, summary }, () => setWaking(true));
       const reply: ChatMessage = { role: 'assistant', content: response.reply };
       setBubbles((current) => [...current, { ...reply, at: timestamp(), mood: response.mood }]);
       if (response.mood) {
@@ -213,6 +218,7 @@ export function BarnabeChat({ onClose, characterId, characterName, color }: Barn
       setHistory(nextHistory.slice(0, -1));
     } finally {
       setLoading(false);
+      setWaking(false);
     }
   };
 
@@ -303,6 +309,9 @@ export function BarnabeChat({ onClose, characterId, characterName, color }: Barn
               <TypingDots color={color} />
             </View>
           </View>
+        ) : null}
+        {loading && waking ? (
+          <GlobalText style={styles.notice}>O Tio Barnabé estava cochilando na rede… já já ele responde!</GlobalText>
         ) : null}
       </ScrollView>
 
